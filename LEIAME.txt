@@ -1,0 +1,47 @@
+CORRIDA DO PEDIDO 3D — HOSPEDAGEM GRATUITA NO RENDER
+=====================================================
+
+O QUE TEM NESTA PASTA
+- index.html    o jogo (o mesmo arquivo que também roda pelo OneDrive)
+- server.js     o servidor: entrega a página e faz o "ponto de encontro" em tempo real
+- package.json  a lista de dependências do servidor
+
+PASSO A PASSO (uma vez só, cerca de 15 minutos)
+1. Crie uma conta gratuita no GitHub (github.com).
+2. Crie um repositório privado: New repository > nome "corrida-do-pedido" > Private > Create repository.
+3. Clique em "uploading an existing file", arraste index.html, server.js e package.json e clique em "Commit changes".
+4. Crie uma conta gratuita no Render (render.com) com "Sign in with GitHub".
+5. No Render: New > Web Service > escolha o repositório corrida-do-pedido e preencha:
+     Language ............ Node
+     Build Command ....... npm install
+     Start Command ....... npm start
+     Instance Type ....... Free
+     Environment Variables  SENHA = a senha da sala (ex.: yellow2026)
+     Health Check Path ... /healthz   (opcional)
+   Clique em "Deploy Web Service". Em 2 a 3 minutos aparece o endereço,
+   por exemplo: https://corrida-do-pedido.onrender.com
+6. Abra o endereço. A tela inicial já vem no modo "Servidor".
+   Faça um teste: entre como facilitador e adicione robôs.
+
+NO DIA DA SESSÃO
+- 3 minutos antes, abra o link no computador do telão. Se o servidor estiver
+  dormindo, o Render mostra uma tela de carregamento por cerca de 1 minuto.
+- Mande no chat do Teams: o link, a senha e o código da sala.
+- Telão: clique em "Entrar como facilitador" e compartilhe essa janela no Teams.
+  Essa janela precisa ficar visível o tempo todo, porque é ela que roda o jogo.
+- Cada pessoa abre o link no Edge ou no Chrome, digita nome, área, código e
+  senha e clica em "Entrar como jogador".
+
+PARA ATUALIZAR O JOGO
+- Substitua o index.html no GitHub (Add file > Upload files).
+  O Render publica a nova versão sozinho.
+
+BOM SABER
+- O plano gratuito dorme depois de 15 minutos sem uso e pode reiniciar a
+  qualquer momento. Se reiniciar no meio da rodada, os jogadores reconectam
+  sozinhos em poucos segundos e o placar não se perde (ele fica no telão).
+- O servidor não grava nada: nomes, áreas e posições ficam só na memória
+  enquanto o jogo está rodando.
+- O endereço é público na internet. Use sempre a SENHA.
+- Confirme com a TI se ela aceita que esse tráfego (nomes, áreas, posições e
+  pontuação do jogo) passe por um serviço externo.
