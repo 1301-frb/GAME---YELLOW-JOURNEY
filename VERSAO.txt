@@ -1,0 +1,59 @@
+CORRIDA DO PEDIDO 3D — VERSÃO 2.1
+==================================
+Data: 15/12/2026
+Base: versão "inicial.padrao" (11/12/2026), que continua guardada à parte
+para voltar atrás se for preciso.
+
+PARA PUBLICAR
+- Só o index.html mudou. Suba o novo index.html na raiz do repositório
+  GAME---YELLOW-JOURNEY (Add file > Upload files > Commit changes).
+  O Render publica sozinho. server.js e package.json continuam iguais
+  (só o número de versão do package.json mudou para 2.0.0).
+- Pelo OneDrive: o mesmo index.html funciona aberto direto do arquivo
+  (modos Online e Demonstração).
+
+CONFERÊNCIA
+- Impressão digital (MD5) do index.html desta versão:
+  b32bb28f077fa91671ce4da97e3a7ad8
+
+O QUE MUDOU NA VERSÃO 2.1
+- Cliente com cor própria: grafite com quadriculado de bandeira de chegada
+  (piso, placa, caminhão, etiquetas das caixas prontas, lista de pedidos e
+  faixa de destino). Antes era amarelo e se confundia com Service.
+
+O QUE MUDOU NA VERSÃO 2
+- Correr: segure Shift (1,5x mais rápido; 1,4x carregando uma caixa).
+- Passar a caixa: Q entrega o pedido ao colega de mãos livres mais perto
+  (até 3 m). Conta no relatório como "Passagens de mão em mão".
+- Bancadas sólidas: ninguém atravessa bancadas nem os equipamentos ao lado
+  delas (vale também para os robôs, que contornam sozinhos).
+- Destino claro: com uma caixa na mão aparece uma faixa no alto da tela
+  ("Pedido #N, leve para ÁREA", com seta de direção e distância), uma
+  trilha de pontos no chão, um anel pulsando e uma seta 3D sobre a área de
+  destino. Mensagens de erro dizem onde você está e para onde o pedido vai.
+- Chat da sala: Enter abre, Enter envia, Esc sai. Jogadores e telão veem.
+- Relatório no fim de cada rodada e no resultado final: botões "Baixar PDF"
+  e "Baixar Excel" para todos, com a comparação das rodadas já jogadas.
+  O Excel tem 3 abas: Comparação, Rodadas e Combinados.
+- 9 personagens para escolher na tela inicial (Operadora, Engenheiro,
+  Analista, Técnica, Supervisor, Comercial, Logística, Qualidade e Robô).
+  A cor do uniforme continua sendo a da área. Os personagens agora têm
+  braços, que levantam a caixa ao carregar.
+- Música do incêndio: o tema de "Na Gruta do Rei da Montanha" (Grieg,
+  domínio público), sintetizado no navegador, que acelera e cresce quanto
+  mais tempo o fogo fica aceso e quanto mais focos houver. Para quando o
+  fogo apaga. O facilitador escolhe: em todos os computadores, só no telão
+  ou desligada. M liga e desliga o som em cada computador.
+
+O QUE TEM AQUI
+- index.html, server.js, package.json, LEIAME.txt: arquivos de publicação.
+- LICENCAS-TERCEIROS.txt: licenças das bibliotecas embutidas (three.js,
+  SDK do Azure Web PubSub, jsPDF, jsPDF-AutoTable, fflate e dependências),
+  todas de uso livre (MIT, BSD, 0BSD ou Zlib), e o crédito da música.
+- fonte/: código-fonte para mudanças futuras (guarde no OneDrive).
+    game.js ........ regras do jogo, rede, cenário 3D, chat, relatórios e música
+    template.html .. telas e estilos
+    build.py ....... junta tudo em um único HTML (python build.py)
+    vendor.js / vendor.min.js .. bibliotecas embutidas
+    mock_wps.js .... servidor de teste local
+    package.json ... dependências de desenvolvimento
